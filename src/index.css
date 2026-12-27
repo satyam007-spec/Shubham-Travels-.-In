@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-navy: #0B1F3A;
+  --color-brand-navy-soft: #132C4E;
+  --color-brand-amber: #F59E0B;
+  --color-brand-amber-deep: #D97706;
+  --color-brand-slate: #475569;
+  --color-canvas: #F6F8FB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-brand-navy);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Studio stage backdrop for framing real fleet photography cleanly */
+.bus-stage-dark {
+  background:
+    radial-gradient(120% 90% at 75% 15%, rgba(245, 158, 11, 0.16) 0%, rgba(245, 158, 11, 0) 55%),
+    radial-gradient(100% 80% at 15% 85%, rgba(56, 189, 248, 0.12) 0%, rgba(56, 189, 248, 0) 55%),
+    linear-gradient(155deg, #071529 0%, #0B1F3A 52%, #132C4E 100%);
+}
+
+.bus-stage-studio {
+  background:
+    radial-gradient(90% 80% at 50% 10%, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 65%),
+    linear-gradient(180deg, #1E293B 0%, #0F172A 100%);
+}
+
+/* Hatched texture for already-booked seats (accessible non-color indicator) */
+.seat-booked-pattern {
+  background-color: #E2E8F0;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    rgba(100, 116, 139, 0.18) 4px,
+    rgba(100, 116, 139, 0.18) 8px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

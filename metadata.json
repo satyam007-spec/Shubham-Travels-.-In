@@ -1,0 +1,6 @@
+{
+  "name": "Shubham Travels",
+  "description": "Online bus ticket booking and fleet charter platform for Shubham Travels with real-time seat selection and instant WhatsApp booking confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
